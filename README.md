@@ -32,7 +32,7 @@ SMARTSHOP is a production-minded Indian multi-category e-commerce storefront and
    npm run seed
    npm run dev
    ```
-   Open `http://localhost:5000` in your browser and verify `http://localhost:5000/api/v1/health/db`.
+   Open `https://swamishop.ai.studio.
 
 ### Scripts
 
