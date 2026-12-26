@@ -1,0 +1,6 @@
+{
+  "name": "SMARTSHOP — Indian Multi-Category Marketplace",
+  "description": "Full-stack multi-category Indian e-commerce marketplace with server-persisted catalog, search, filters, cart, simulated checkout, reviews, and role-gated Admin Console.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

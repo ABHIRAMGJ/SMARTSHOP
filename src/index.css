@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@theme {
+  --color-swami-evergreen: #122D2B;
+  --color-swami-forest: #1A3E3B;
+  --color-swami-gold: #C9A45D;
+  --color-swami-gold-deep: #B58E44;
+  --color-swami-ivory: #F8F6EF;
+  --color-swami-stone: #F2EFE7;
+  --color-swami-border: #E4DFD3;
+  --color-swami-ink: #12201E;
+  --color-swami-muted: #52605D;
+}
+
+@layer base {
+  :root {
+    --font-editorial: 'Fraunces', Georgia, serif;
+    --font-display: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+
+  html, body {
+    font-family: var(--font-sans);
+    background-color: #F8F6EF;
+    color: #12201E;
+    overflow-x: clip;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-editorial {
+    font-family: var(--font-editorial);
+  }
+
+  .font-mono-num {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Accessible focus ring across all interactive elements */
+:focus-visible {
+  outline: 2px solid #C9A45D;
+  outline-offset: 2px;
+}
+
+/* Subtle horizontal scrollbars hidden on category strips */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Smooth reduced-motion safe transitions */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
